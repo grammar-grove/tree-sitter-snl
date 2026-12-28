@@ -5,27 +5,25 @@
       "name": "snl",
       "path": ".",
       "scope": "source.snl",
-      "file-types": [
-        "st",
-        "stt"
-      ],
+      "file-types": ["st", "stt"],
       "injection-regex": "^snl$",
       "highlights": "queries/highlights.scm",
-      "injections": "queries/injections.scm"
+      "injections": "queries/injections.scm",
+      "title": "EPICS SNL"
     }
   ],
   "metadata": {
-    "links": {
-      "repository": "https://github.com/minijackson/tree-sitter-snl"
-    },
-    "version": "0.2.1",
+    "version": "0.1.0",
     "license": "MIT",
     "description": "tree-sitter grammar for the EPICS Sequencer's SNL files",
     "authors": [
       {
-        "name": "Rémi NICOLE",
+        "name": "R\u00e9mi NICOLE",
         "email": "remi.nicole@cea.fr"
       }
-    ]
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-snl"
+    }
   }
 }
